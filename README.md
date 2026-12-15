@@ -345,6 +345,8 @@ A quick glossary of all the internal names used in the game translated into Engl
 | 259 |        Greisman       |   Wheelchair   |
 | 260 |         Brenna        |     Dstrong    |
 | 261 |        Fidella        |      TWOB      |
+| 262 |         Hestia        |     Hestia     |
+| 263 |    Ais Wallenstein    |       Ais      |
 <!-- heroes-end -->
 
 ## Bosses
@@ -617,6 +619,7 @@ A quick glossary of all the internal names used in the game translated into Engl
 | 1269 |          Naroko          |        SWQ        |
 | 1270 |       Great Sandmaw      |    BossRockWorm   |
 | 1271 |     Tidedrinker Larva    |  BossRockWormMini |
+| 1272 |          Asmogus         |   BossDevilGoat   |
 | 1273 |      Demonic Nemora      |    DarkYeanling   |
 <!-- bosses-end -->
 
@@ -654,5 +657,6 @@ A quick glossary of all the internal names used in the game translated into Engl
 | 6028 | Count Snickerfang |  CarrotRabbit |
 | 6029 |   Twinlum Spirit  |   LunarAries  |
 | 6030 |     Blazefang     |   CandleDog   |
+| 6031 |  Regal Frostwing  |    Griffon    |
 | 6103 |                   |    OrcBall    |
 <!-- pets-end -->
